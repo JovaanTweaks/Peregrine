@@ -1,0 +1,25 @@
+PEREGRINE - LICENCIA DE USO (BORRADOR)
+
+Copyright (c) 2026 Peregrine. Todos los derechos reservados.
+
+Este es un texto base, NO un asesoramiento legal. Antes de repartir el programa
+a otras personas conviene que lo revise un abogado de tu país.
+
+1. Titularidad. Peregrine (programa, código, diseño, logotipo y textos) es obra
+   protegida por derechos de autor. El autor conserva todos los derechos.
+2. Permiso de uso. Se otorga al usuario una licencia personal, no exclusiva,
+   no transferible y revocable para usar el programa tal como se entrega.
+3. Prohibido, sin permiso escrito del autor: copiar o redistribuir el programa
+   o parte de él, venderlo, alquilarlo, sublicenciarlo, modificarlo, hacer obras
+   derivadas, descompilarlo o intentar obtener su código fuente, y quitar los
+   avisos de autoría o de terceros.
+4. Componentes de terceros. Peregrine usa bibliotecas de código abierto bajo sus
+   propias licencias (ver AVISOS_TERCEROS.txt) y Microsoft Edge WebView2, sujeto
+   a los términos de Microsoft. Esta licencia no cambia los derechos que esas
+   licencias dan sobre sus propios componentes.
+5. Datos. Los datos del usuario (favoritos, historial, cuentas) se guardan en su
+   propio equipo. El autor no los recibe.
+6. Sin garantía. El programa se entrega "tal cual", en versión de pruebas, sin
+   garantía de ningún tipo. El autor no responde por daños derivados de su uso,
+   en la medida que la ley lo permita.
+7. Terminación. Esta licencia termina si se incumple alguna condición.
