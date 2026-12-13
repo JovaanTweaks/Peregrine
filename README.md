@@ -14,7 +14,7 @@ Pestañas de incógnito, pestañas ancladas, modo cine (sin bordes) y buscador d
 
 Control de velocidad de video con atajos que podés cambiar, e imagen en imagen.
 
-Asistente de IA que usa tu propio modelo local (LM Studio u Ollama). No envía nada a internet.
+Asistente de IA que usa tu propio modelo local (LM Studio u Ollama) sin enviar nada a internet. Opcionalmente puedes conectar una API en la nube; en ese caso el texto que le pidas procesar se envía a ese servicio.
 
 Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
@@ -26,7 +26,7 @@ Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windo
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
-fc578dcdfc5de474ed3e8436a6e223ea1239cf5084dde736fa6f0d4bd006f8e6
+7e21b65732c8330ecd1dc5e61be8faa43c5c695fbca3a6a0a73646aa424ff68b
 
 ## Aviso
 
