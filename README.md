@@ -26,7 +26,7 @@ Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windo
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
-43ecd5858b2b464fcb0cfcffc1217c8c6ba3eb8bd581403cb5adbb916aad1b60
+fc578dcdfc5de474ed3e8436a6e223ea1239cf5084dde736fa6f0d4bd006f8e6
 
 ## Aviso
 
