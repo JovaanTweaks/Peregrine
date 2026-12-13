@@ -2,7 +2,7 @@
 
 Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloqueador de anuncios integrado y un modo juego que pausa el dibujado de las páginas cuando estás en otra ventana.
 
-**Versión 0.2.8 · Early Access** (versión de pruebas: puede tener errores)
+**Versión 0.2.9 · Early Access** (versión de pruebas: puede tener errores)
 
 ## Qué trae
 - Bloqueador de anuncios y rastreadores con tres intensidades. Intenta pasar desapercibido ante las páginas que detectan bloqueadores (no siempre lo logra).
@@ -13,14 +13,14 @@ Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloque
 - Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
 ## Descargar
-En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.8.exe` (1.6M).
+En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.9.exe` (1.6M).
 
 Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windows 11 y con Edge).
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
 ```
-aac92412139c545f35b5453afa8a837ef0d6dd4386158d6cbe578c618f6c29c6
+cecefbacf95e16789f6420fa8de940299fb31057c482e5ecb8c00e66fb743ab5
 ```
 
 ## Qué hace y qué no (en serio)
