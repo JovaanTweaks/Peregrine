@@ -4,7 +4,7 @@
 
 Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloqueador de anuncios integrado y un modo juego que pausa el dibujado de las páginas cuando estás en otra ventana.
 
-**Versión 0.2.13 · Early Access** (versión de pruebas: puede tener errores)
+**Versión 0.2.14 · Early Access** (versión de pruebas: puede tener errores)
 
 ## Qué trae
 - Bloqueador de anuncios y rastreadores con tres intensidades. Intenta pasar desapercibido ante las páginas que detectan bloqueadores (no siempre lo logra).
@@ -26,14 +26,14 @@ Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloque
 - Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
 ## Descargar
-En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.13.exe` (2.1 MB).
+En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.14.exe` (2.1 MB).
 
 Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windows 11 y con Edge).
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
 ```
-1febcf85077434122ca013d5770643136aea70cb34fec0ac813eaf54b15870f7
+0a6a37e086cccb65c455a2b00b476b2261ee9ac34df08c7a7fb961f6501b18be
 ```
 
 ## Qué hace y qué no (en serio)
@@ -68,7 +68,7 @@ Además, el motor de Edge en el que se apoya puede conectarse a Microsoft por su
 Cómo comprobarlo vos mismo:
 - Abrí el Monitor de recursos de Windows, pestaña Red, y mirá a qué direcciones se conecta Peregrine mientras lo usás.
 - O bloquealo en el firewall de Windows y comprobá que las páginas siguen cargando solo con lo que vos abrís.
-- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.13.exe`
+- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.14.exe`
 - Subilo a un analizador independiente, como VirusTotal, antes de abrirlo. Al ser un programa nuevo y sin firma, algún antivirus puede marcarlo por precaución.
 - Probalo primero en Windows Sandbox o en una máquina virtual, si no querés confiar de entrada.
 
