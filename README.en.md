@@ -4,7 +4,7 @@
 
 A fast, light browser for Windows, written in Rust. Dark interface, built-in ad blocker and a game mode that pauses page drawing while you're in another window.
 
-**Version 0.2.18 · Early Access** (test version: it may have bugs)
+**Version 0.2.19 · Early Access** (test version: it may have bugs)
 
 ## What it has
 - Ad and tracker blocker with three intensities. It tries to go unnoticed on pages that detect blockers (it doesn't always manage to).
@@ -15,6 +15,8 @@ A fast, light browser for Windows, written in Rust. Dark interface, built-in ad 
 - Home page with cards you can choose and reorder.
 - Automatic resolution: if you play with a stretched resolution, it raises it while you browse and gives yours back when you return to the game (off by default).
 - Full tutorial inside the browser, which you can skip.
+- Discord presence (off by default): shows on your profile what you are watching or listening to, with the title and the minutes. Needs desktop Discord and the Client ID of an application of yours. Not shown in incognito.
+- Listening logger (off by default): a tray icon logs what plays on Windows (Spotify, browsers, players) and shows it in Music, "Your usage". Saved only on your PC.
 - Game mode: pauses page drawing when another window is in front.
 - Incognito window without your photo, name or bookmarks (extensions are optional there), pinned tabs, cinema mode (borderless) and find in page.
 - Home page shortcuts: pick from popular sites or add your own, with their logo or your own picture.
@@ -33,14 +35,14 @@ A fast, light browser for Windows, written in Rust. Dark interface, built-in ad 
 - Bring bookmarks and extensions from Brave, Chrome and Edge.
 
 ## Download
-In this repository's **Releases** section, download `Peregrine-0.2.18.exe` (2.2 MB).
+In this repository's **Releases** section, download `Peregrine-0.2.19.exe` (2.2 MB).
 
 It needs Windows 10 or 11 with the Microsoft Edge WebView2 Runtime (already included with Windows 11 and Edge).
 
 SHA-256 of the file, to check that it wasn't altered:
 
 ```
-ceb4b2fac4b3ff4b380a42bcd5ee4e512a9b9864a1f4583b147291c6dd801a34
+f9caf2a2c7b64001e859aa065a817e2bc1592c95856a47b68319ed41daee77ff
 ```
 
 ## What it does and doesn't do (seriously)
@@ -75,7 +77,7 @@ In addition, the Edge engine it relies on may connect to Microsoft on its own, l
 
 How to check it yourself:
 - Open Windows Resource Monitor, Network tab, and see which addresses Peregrine connects to while you use it.
-- Check the SHA-256 of what you downloaded. In PowerShell, in the download folder: `Get-FileHash .\Peregrine-0.2.18.exe`
+- Check the SHA-256 of what you downloaded. In PowerShell, in the download folder: `Get-FileHash .\Peregrine-0.2.19.exe`
 - Upload it to an independent scanner, such as VirusTotal, before opening it. As it's a new, unsigned program, some antivirus may flag it as a precaution.
 - Try it first in Windows Sandbox or a virtual machine, if you don't want to trust it right away.
 
