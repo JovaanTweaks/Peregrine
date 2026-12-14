@@ -1,14 +1,23 @@
 # Peregrine
 
+[English](README.en.md)
+
 Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloqueador de anuncios integrado y un modo juego que pausa el dibujado de las páginas cuando estás en otra ventana.
 
-**Versión 0.2.12 · Early Access** (versión de pruebas: puede tener errores)
+**Versión 0.2.13 · Early Access** (versión de pruebas: puede tener errores)
 
 ## Qué trae
 - Bloqueador de anuncios y rastreadores con tres intensidades. Intenta pasar desapercibido ante las páginas que detectan bloqueadores (no siempre lo logra).
 - Modo juego: pausa el dibujado de las páginas cuando otra ventana está delante.
-- Pestañas de incógnito, pestañas ancladas, modo cine (sin bordes) y buscador dentro de la página.
+- Ventana de incógnito sin tu foto, nombre ni favoritos (las extensiones ahí son opcionales), pestañas ancladas, modo cine (sin bordes) y buscador dentro de la página.
 - Accesos directos en el inicio: elegís entre sitios populares o agregás los tuyos, con su logo o una foto propia.
+- Pantalla dividida: dos páginas a la vez en la misma ventana.
+- Espacios: cada uno con sus pestañas y sus propias cuentas (por ejemplo, dos Gmail al mismo tiempo).
+- Modo lectura y lectura en voz alta con las voces instaladas en Windows.
+- Permisos por sitio: elegís qué página puede usar la cámara, el micrófono, la ubicación o las notificaciones.
+- Atajos de teclado que podés cambiar.
+- En español y en inglés.
+- Al abrirlo, vuelven las pestañas que tenías.
 - Grupos de pestañas con nombre y color, y pestañas arriba o al costado.
 - Captura de la parte visible o de la página entera.
 - Panel de rendimiento: cuánta memoria y procesador usa cada pestaña, con un botón para liberarla.
@@ -17,14 +26,14 @@ Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloque
 - Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
 ## Descargar
-En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.12.exe` (1.9 MB).
+En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.13.exe` (2.1 MB).
 
 Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windows 11 y con Edge).
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
 ```
-a06cc3d16acef0bb0888341ec6577cf5d601bc437781661707add0a93ace4640
+1febcf85077434122ca013d5770643136aea70cb34fec0ac813eaf54b15870f7
 ```
 
 ## Qué hace y qué no (en serio)
@@ -59,7 +68,7 @@ Además, el motor de Edge en el que se apoya puede conectarse a Microsoft por su
 Cómo comprobarlo vos mismo:
 - Abrí el Monitor de recursos de Windows, pestaña Red, y mirá a qué direcciones se conecta Peregrine mientras lo usás.
 - O bloquealo en el firewall de Windows y comprobá que las páginas siguen cargando solo con lo que vos abrís.
-- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.12.exe`
+- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.13.exe`
 - Subilo a un analizador independiente, como VirusTotal, antes de abrirlo. Al ser un programa nuevo y sin firma, algún antivirus puede marcarlo por precaución.
 - Probalo primero en Windows Sandbox o en una máquina virtual, si no querés confiar de entrada.
 
