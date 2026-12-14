@@ -4,10 +4,16 @@
 
 Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloqueador de anuncios integrado y un modo juego que pausa el dibujado de las páginas cuando estás en otra ventana.
 
-**Versión 0.2.14 · Early Access** (versión de pruebas: puede tener errores)
+**Versión 0.2.15 · Early Access** (versión de pruebas: puede tener errores)
 
 ## Qué trae
 - Bloqueador de anuncios y rastreadores con tres intensidades. Intenta pasar desapercibido ante las páginas que detectan bloqueadores (no siempre lo logra).
+- El bloqueador usa listas públicas (EasyList y otras), que Peregrine baja de sus autores y renueva cada pocos días.
+- Las pestañas que no mirás se congelan: dejan de gastar procesador y siguen donde estaban cuando volvés.
+- Música: buscá canciones de YouTube, armá listas y seguí escuchando mientras navegás.
+- Extensiones desde la Chrome Web Store (muchas funcionan; las que dependen de funciones propias de Chrome pueden fallar).
+- Página de inicio con tarjetas para elegir y ordenar.
+- Resolución automática: si jugás con una resolución estirada, la sube al navegar y te devuelve la tuya al volver al juego (apagado de fábrica).
 - Modo juego: pausa el dibujado de las páginas cuando otra ventana está delante.
 - Ventana de incógnito sin tu foto, nombre ni favoritos (las extensiones ahí son opcionales), pestañas ancladas, modo cine (sin bordes) y buscador dentro de la página.
 - Accesos directos en el inicio: elegís entre sitios populares o agregás los tuyos, con su logo o una foto propia.
@@ -26,14 +32,14 @@ Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloque
 - Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
 ## Descargar
-En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.14.exe` (2.1 MB).
+En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.15.exe` (2.2 MB).
 
 Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windows 11 y con Edge).
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
 ```
-0a6a37e086cccb65c455a2b00b476b2261ee9ac34df08c7a7fb961f6501b18be
+5edff32da11bf6948cf5f7d549be60c12f726cd0a3a296512bc137af1cf2b994
 ```
 
 ## Qué hace y qué no (en serio)
@@ -56,8 +62,11 @@ Conexiones que hace el programa por sí mismo:
 
 | A dónde | Para qué | Cuándo |
 |---|---|---|
-| `api.github.com`, `github.com` | Buscar y bajar actualizaciones | Al buscar actualizaciones |
-| `suggestqueries.google.com` | Sugerencias de búsqueda | Al escribir en la barra (se apaga en Configuración, Privacidad) |
+| `api.github.com`, `github.com` | Buscar y bajar actualizaciones | Al abrir y cada 10 minutos |
+| `suggestqueries.google.com` | Sugerencias de búsqueda | Al escribir en la barra o en el buscador del inicio, también en incógnito (se apaga en Configuración, Privacidad) |
+| `easylist.to`, `easylist-downloads.adblockplus.org` | Bajar las listas del bloqueador | Solo con el bloqueador activado, cada pocos días |
+| `youtube.com`, `i.ytimg.com` | Buscar y reproducir canciones | Solo si usás Música |
+| `clients2.google.com` | Bajar una extensión | Solo cuando agregás una de la Chrome Web Store |
 | Los sitios que tenés abiertos, en favoritos o en los accesos del inicio | Pedir su logo | Al mostrar sus pestañas o accesos (los sitios más conocidos ya traen el logo incluido) |
 | `open-meteo.com` | El clima de la página de inicio | Solo si elegís una ciudad |
 | `ipwho.is` | Adivinar tu ciudad por la IP | Solo si tocás «Detectar mi ubicación» y lo permitís |
@@ -68,7 +77,7 @@ Además, el motor de Edge en el que se apoya puede conectarse a Microsoft por su
 Cómo comprobarlo vos mismo:
 - Abrí el Monitor de recursos de Windows, pestaña Red, y mirá a qué direcciones se conecta Peregrine mientras lo usás.
 - O bloquealo en el firewall de Windows y comprobá que las páginas siguen cargando solo con lo que vos abrís.
-- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.14.exe`
+- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.15.exe`
 - Subilo a un analizador independiente, como VirusTotal, antes de abrirlo. Al ser un programa nuevo y sin firma, algún antivirus puede marcarlo por precaución.
 - Probalo primero en Windows Sandbox o en una máquina virtual, si no querés confiar de entrada.
 

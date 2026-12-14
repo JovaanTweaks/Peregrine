@@ -4,10 +4,16 @@
 
 A fast, light browser for Windows, written in Rust. Dark interface, built-in ad blocker and a game mode that pauses page drawing while you're in another window.
 
-**Version 0.2.14 · Early Access** (test version: it may have bugs)
+**Version 0.2.15 · Early Access** (test version: it may have bugs)
 
 ## What it has
 - Ad and tracker blocker with three intensities. It tries to go unnoticed on pages that detect blockers (it doesn't always manage to).
+- The blocker uses public lists (EasyList and others), which Peregrine downloads from their authors and refreshes every few days.
+- Tabs you are not looking at are frozen: they stop using CPU and are right where you left them when you come back.
+- Music: search YouTube songs, make playlists and keep listening while you browse.
+- Extensions from the Chrome Web Store (many work; those that depend on Chrome's own features may fail).
+- Home page with cards you can choose and reorder.
+- Automatic resolution: if you play with a stretched resolution, it raises it while you browse and gives yours back when you return to the game (off by default).
 - Game mode: pauses page drawing when another window is in front.
 - Incognito window without your photo, name or bookmarks (extensions are optional there), pinned tabs, cinema mode (borderless) and find in page.
 - Home page shortcuts: pick from popular sites or add your own, with their logo or your own picture.
@@ -26,14 +32,14 @@ A fast, light browser for Windows, written in Rust. Dark interface, built-in ad 
 - Bring bookmarks and extensions from Brave, Chrome and Edge.
 
 ## Download
-In this repository's **Releases** section, download `Peregrine-0.2.14.exe` (2.1 MB).
+In this repository's **Releases** section, download `Peregrine-0.2.15.exe` (2.2 MB).
 
 It needs Windows 10 or 11 with the Microsoft Edge WebView2 Runtime (already included with Windows 11 and Edge).
 
 SHA-256 of the file, to check that it wasn't altered:
 
 ```
-0a6a37e086cccb65c455a2b00b476b2261ee9ac34df08c7a7fb961f6501b18be
+5edff32da11bf6948cf5f7d549be60c12f726cd0a3a296512bc137af1cf2b994
 ```
 
 ## What it does and doesn't do (seriously)
@@ -54,8 +60,11 @@ Connections the program makes by itself:
 
 | Where | What for | When |
 |---|---|---|
-| `api.github.com`, `github.com` | Look for and download updates | When checking for updates |
-| `suggestqueries.google.com` | Search suggestions | As you type in the bar (can be turned off in Settings, Privacy) |
+| `api.github.com`, `github.com` | Look for and download updates | On start and every 10 minutes |
+| `suggestqueries.google.com` | Search suggestions | As you type in the bar or the home search box, also in incognito (can be turned off in Settings, Privacy) |
+| `easylist.to`, `easylist-downloads.adblockplus.org` | Download the blocker lists | Only with the blocker on, every few days |
+| `youtube.com`, `i.ytimg.com` | Search and play songs | Only if you use Music |
+| `clients2.google.com` | Download an extension | Only when you add one from the Chrome Web Store |
 | Sites you have open, in bookmarks or in home shortcuts | Get their logo | When showing their tabs or shortcuts (the best-known sites already come with the logo included) |
 | `open-meteo.com` | The weather on the home page | Only if you choose a city |
 | `ipwho.is` | Guess your city from the IP | Only if you click "Detect my location" and allow it |
@@ -65,7 +74,7 @@ In addition, the Edge engine it relies on may connect to Microsoft on its own, l
 
 How to check it yourself:
 - Open Windows Resource Monitor, Network tab, and see which addresses Peregrine connects to while you use it.
-- Check the SHA-256 of what you downloaded. In PowerShell, in the download folder: `Get-FileHash .\Peregrine-0.2.14.exe`
+- Check the SHA-256 of what you downloaded. In PowerShell, in the download folder: `Get-FileHash .\Peregrine-0.2.15.exe`
 - Upload it to an independent scanner, such as VirusTotal, before opening it. As it's a new, unsigned program, some antivirus may flag it as a precaution.
 - Try it first in Windows Sandbox or a virtual machine, if you don't want to trust it right away.
 
