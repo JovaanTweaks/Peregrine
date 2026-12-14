@@ -2,12 +2,13 @@
 
 Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloqueador de anuncios integrado y un modo juego que pausa el dibujado de las páginas cuando estás en otra ventana.
 
-**Versión 0.2.11 · Early Access** (versión de pruebas: puede tener errores)
+**Versión 0.2.12 · Early Access** (versión de pruebas: puede tener errores)
 
 ## Qué trae
 - Bloqueador de anuncios y rastreadores con tres intensidades. Intenta pasar desapercibido ante las páginas que detectan bloqueadores (no siempre lo logra).
 - Modo juego: pausa el dibujado de las páginas cuando otra ventana está delante.
 - Pestañas de incógnito, pestañas ancladas, modo cine (sin bordes) y buscador dentro de la página.
+- Accesos directos en el inicio: elegís entre sitios populares o agregás los tuyos, con su logo o una foto propia.
 - Grupos de pestañas con nombre y color, y pestañas arriba o al costado.
 - Captura de la parte visible o de la página entera.
 - Panel de rendimiento: cuánta memoria y procesador usa cada pestaña, con un botón para liberarla.
@@ -16,14 +17,14 @@ Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloque
 - Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
 ## Descargar
-En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.11.exe` (1.7 MB).
+En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.12.exe` (1.9 MB).
 
 Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windows 11 y con Edge).
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
 ```
-4ae8a80ca6f3411f915d8d564e7624ac7af6bc51d4b0c39aacbf9fb290d739da
+a06cc3d16acef0bb0888341ec6577cf5d601bc437781661707add0a93ace4640
 ```
 
 ## Qué hace y qué no (en serio)
@@ -48,7 +49,7 @@ Conexiones que hace el programa por sí mismo:
 |---|---|---|
 | `api.github.com`, `github.com` | Buscar y bajar actualizaciones | Al buscar actualizaciones |
 | `suggestqueries.google.com` | Sugerencias de búsqueda | Al escribir en la barra (se apaga en Configuración, Privacidad) |
-| Los sitios que tenés abiertos o en favoritos | Pedir su icono | Al mostrar sus pestañas o accesos |
+| Los sitios que tenés abiertos, en favoritos o en los accesos del inicio | Pedir su logo | Al mostrar sus pestañas o accesos (los sitios más conocidos ya traen el logo incluido) |
 | `open-meteo.com` | El clima de la página de inicio | Solo si elegís una ciudad |
 | `ipwho.is` | Adivinar tu ciudad por la IP | Solo si tocás «Detectar mi ubicación» y lo permitís |
 | La API de IA que configures | El asistente | Solo si la configurás |
@@ -58,7 +59,7 @@ Además, el motor de Edge en el que se apoya puede conectarse a Microsoft por su
 Cómo comprobarlo vos mismo:
 - Abrí el Monitor de recursos de Windows, pestaña Red, y mirá a qué direcciones se conecta Peregrine mientras lo usás.
 - O bloquealo en el firewall de Windows y comprobá que las páginas siguen cargando solo con lo que vos abrís.
-- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.11.exe`
+- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.12.exe`
 - Subilo a un analizador independiente, como VirusTotal, antes de abrirlo. Al ser un programa nuevo y sin firma, algún antivirus puede marcarlo por precaución.
 - Probalo primero en Windows Sandbox o en una máquina virtual, si no querés confiar de entrada.
 
