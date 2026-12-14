@@ -4,7 +4,7 @@
 
 A fast, light browser for Windows, written in Rust. Dark interface, built-in ad blocker and a game mode that pauses page drawing while you're in another window.
 
-**Version 0.2.16 · Early Access** (test version: it may have bugs)
+**Version 0.2.17 · Early Access** (test version: it may have bugs)
 
 ## What it has
 - Ad and tracker blocker with three intensities. It tries to go unnoticed on pages that detect blockers (it doesn't always manage to).
@@ -33,14 +33,14 @@ A fast, light browser for Windows, written in Rust. Dark interface, built-in ad 
 - Bring bookmarks and extensions from Brave, Chrome and Edge.
 
 ## Download
-In this repository's **Releases** section, download `Peregrine-0.2.16.exe` (2.2 MB).
+In this repository's **Releases** section, download `Peregrine-0.2.17.exe` (2.2 MB).
 
 It needs Windows 10 or 11 with the Microsoft Edge WebView2 Runtime (already included with Windows 11 and Edge).
 
 SHA-256 of the file, to check that it wasn't altered:
 
 ```
-72550a61545a18087d90d767c7e01746827d1498f58ff26e987ed7f64bd4a7cc
+b5b0eeb088da10e2ce6448d8e717b5e42c38104d64b4be318afc90e6d09b3b75
 ```
 
 ## What it does and doesn't do (seriously)
@@ -75,7 +75,7 @@ In addition, the Edge engine it relies on may connect to Microsoft on its own, l
 
 How to check it yourself:
 - Open Windows Resource Monitor, Network tab, and see which addresses Peregrine connects to while you use it.
-- Check the SHA-256 of what you downloaded. In PowerShell, in the download folder: `Get-FileHash .\Peregrine-0.2.16.exe`
+- Check the SHA-256 of what you downloaded. In PowerShell, in the download folder: `Get-FileHash .\Peregrine-0.2.17.exe`
 - Upload it to an independent scanner, such as VirusTotal, before opening it. As it's a new, unsigned program, some antivirus may flag it as a precaution.
 - Try it first in Windows Sandbox or a virtual machine, if you don't want to trust it right away.
 
