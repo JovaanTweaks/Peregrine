@@ -2,25 +2,28 @@
 
 Navegador rápido y liviano para Windows, hecho en Rust. Interfaz oscura, bloqueador de anuncios integrado y un modo juego que pausa el dibujado de las páginas cuando estás en otra ventana.
 
-**Versión 0.2.9 · Early Access** (versión de pruebas: puede tener errores)
+**Versión 0.2.10 · Early Access** (versión de pruebas: puede tener errores)
 
 ## Qué trae
 - Bloqueador de anuncios y rastreadores con tres intensidades. Intenta pasar desapercibido ante las páginas que detectan bloqueadores (no siempre lo logra).
 - Modo juego: pausa el dibujado de las páginas cuando otra ventana está delante.
 - Pestañas de incógnito, pestañas ancladas, modo cine (sin bordes) y buscador dentro de la página.
+- Grupos de pestañas con nombre y color, y pestañas arriba o al costado.
+- Captura de la parte visible o de la página entera.
+- Panel de rendimiento: cuánta memoria y procesador usa cada pestaña, con un botón para liberarla.
 - Control de velocidad de video con atajos que podés cambiar, e imagen en imagen.
-- Asistente de IA que usa tu propio modelo local (LM Studio u Ollama). No envía nada a internet.
+- Asistente de IA con tu propio modelo local (LM Studio u Ollama): así, lo que le escribís no sale de tu PC. También podés configurar una API en la nube con tu clave; en ese caso lo que le escribas va a ese proveedor.
 - Traer favoritos y extensiones desde Brave, Chrome y Edge.
 
 ## Descargar
-En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.9.exe` (1.6M).
+En la sección **Releases** de este repositorio, bajá `Peregrine-0.2.10.exe` (1.7 MB).
 
 Necesita Windows 10 u 11 con Microsoft Edge WebView2 Runtime (ya viene con Windows 11 y con Edge).
 
 SHA-256 del archivo, para comprobar que no se alteró:
 
 ```
-cecefbacf95e16789f6420fa8de940299fb31057c482e5ecb8c00e66fb743ab5
+0365d81c2e9447cb9d545e8fccc17c9bde761bbe81d580d29680dd0a66639132
 ```
 
 ## Qué hace y qué no (en serio)
@@ -39,17 +42,35 @@ No te pedimos que nos creas: te damos cómo verificarlo.
 
 Peregrine no tiene servidor propio. No hay cuenta en la nube, ni telemetría propia, ni nada que reciba tus contraseñas, tu historial o tus favoritos. Todo se guarda en tu PC, en la carpeta `%APPDATA%\Peregrine`.
 
-Las únicas conexiones que hace el programa por sí mismo son: GitHub, para buscar actualizaciones; Google, para las sugerencias de búsqueda al escribir en la barra (se apaga en Configuración, Privacidad); y tu propia API de IA, solo si tú la configuras. Además, el motor de Edge en el que se apoya puede conectarse a Microsoft, como cualquier navegador basado en él.
+Conexiones que hace el programa por sí mismo:
+
+| A dónde | Para qué | Cuándo |
+|---|---|---|
+| `api.github.com`, `github.com` | Buscar y bajar actualizaciones | Al buscar actualizaciones |
+| `suggestqueries.google.com` | Sugerencias de búsqueda | Al escribir en la barra (se apaga en Configuración, Privacidad) |
+| Los sitios que tenés abiertos o en favoritos | Pedir su icono | Al mostrar sus pestañas o accesos |
+| `open-meteo.com` | El clima de la página de inicio | Solo si elegís una ciudad |
+| `ipwho.is` | Adivinar tu ciudad por la IP | Solo si tocás «Detectar mi ubicación» y lo permitís |
+| La API de IA que configures | El asistente | Solo si la configurás |
+
+Además, el motor de Edge en el que se apoya puede conectarse a Microsoft por su cuenta, como cualquier navegador basado en él. Y las páginas que abrís, claro, hacen sus propias conexiones.
 
 Cómo comprobarlo vos mismo:
 - Abrí el Monitor de recursos de Windows, pestaña Red, y mirá a qué direcciones se conecta Peregrine mientras lo usás.
 - O bloquealo en el firewall de Windows y comprobá que las páginas siguen cargando solo con lo que vos abrís.
-- Comprobá el SHA-256 de lo que descargás contra el de esta página.
+- Comprobá el SHA-256 de lo que descargaste. En PowerShell, en la carpeta de la descarga: `Get-FileHash .\Peregrine-0.2.10.exe`
+- Subilo a un analizador independiente, como VirusTotal, antes de abrirlo. Al ser un programa nuevo y sin firma, algún antivirus puede marcarlo por precaución.
+- Probalo primero en Windows Sandbox o en una máquina virtual, si no querés confiar de entrada.
 
-Lo que medimos nosotros: con la página de inicio abierta, durante 40 segundos, solo hubo dos destinos HTTPS (un rango de Cloudflare y un rango de Microsoft), sin contar las actualizaciones. Esto no reemplaza una auditoría: el código fuente todavía no es público, por eso preferimos darte formas de verificar y no promesas.
+Lo que medimos nosotros, con una versión anterior: con la página de inicio abierta, durante 40 segundos, solo hubo dos destinos HTTPS (un rango de Cloudflare y un rango de Microsoft), sin contar las actualizaciones.
 
-## Aviso
-El programa **no está firmado digitalmente**, así que Windows SmartScreen o tu antivirus pueden mostrar una advertencia la primera vez. Si te preocupa, comprobá el SHA-256 de arriba.
+## Lo que hoy no podés comprobar
+
+- **El código fuente no es público.** Nadie de afuera puede revisar qué hace por dentro ni recompilarlo para comparar. Las pruebas de arriba muestran cómo se comporta, no reemplazan una auditoría.
+- **El programa no está firmado digitalmente.** Windows SmartScreen o tu antivirus pueden avisarte la primera vez.
+- **El SHA-256 tiene un límite.** Sirve para saber que la descarga llegó igual a como se publicó en GitHub. No demuestra quién la hizo ni que sea segura, porque el código y el archivo están en el mismo lugar.
+
+Si alguna de estas cosas es importante para vos, es una razón válida para esperar.
 
 ## Licencia
 Todos los derechos reservados. El código fuente no es público. Ver `LICENCIA.txt` y `AVISOS_TERCEROS.txt`.
